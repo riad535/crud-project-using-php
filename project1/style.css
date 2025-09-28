@@ -1,0 +1,80 @@
+/* Simple modern form styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+  }
+  
+  .container {
+    width: 350px;
+    background: #fff;
+    padding: 30px;
+    margin: 80px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #0edf18;
+  }
+  
+  p {
+    text-align: center;
+    margin-top: 10px;
+  }
+  a {
+    color: #33ae37;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Message box styles */
+.error-box {
+    background: #ffe1e1;
+    color: #c70000;
+    padding: 10px;
+    border: 1px solid #c70000;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  .success-box {
+    background: #e1ffea;
+    color: #1f8a3e;
+    padding: 10px;
+    border: 1px solid #1f8a3e;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
